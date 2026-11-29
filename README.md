@@ -1,0 +1,5 @@
+Catherine Rahel Clarissa (16626116)
+Revina Nafisah Putri (16626204)
+Rizki Fadhilah (16626246) 
+Steffaney Hannalore Chang (16626248) 
+Harya Bima Wicaksana (16626374)
